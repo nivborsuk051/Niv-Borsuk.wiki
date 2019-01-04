@@ -28,7 +28,7 @@ Trademark #2 – Is Knowledgeable
 
 Exact 
 
-Niv Borsuk, Niv Borsuk Philippines can present realities from memory and be sure about conveying them. Actualities must be precise – else, he can state he isn't sure and return to the client inquiring. 
+[Niv Borsuk](https://www.slideshare.net/nivborsuk051/best-tour-guide-niv-borsuk-niv-borsuk-philippines), Niv Borsuk Philippines can present realities from memory and be sure about conveying them. Actualities must be precise – else, he can state he isn't sure and return to the client inquiring. 
 
 Multilingual 
 
